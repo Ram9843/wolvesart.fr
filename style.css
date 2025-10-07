@@ -1,0 +1,42 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  background-image: url(./images/background.png);
+  background-repeat: no-repeat;
+}
+
+a{
+  text-decoration: none;
+  color: #fff;
+  display: inline-block;
+}
+
+.body{
+  margin-top: 50%;
+}
+.body img{
+  width: 600px;
+  height: 700px;
+}
+.logo{
+  background-color: #16181C;
+}
+.banner{
+  background-color: #000000;
+}
+.hero{
+  background-color: #16181C;
+}
+.project{
+  background-color: #16181C;
+}
+footer{
+  background-color: #16181C;
+}
+/*background-color: #484848;*/
